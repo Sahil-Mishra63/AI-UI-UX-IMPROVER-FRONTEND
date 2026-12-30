@@ -1,5 +1,18 @@
+
 <div class="min-h-screen bg-slate-950 flex items-center justify-center">
-  <h1 class="text-5xl font-bold text-white">
-    AI UI/UX IMPROVER
-  </h1>
+  <div class="text-center p-8">
+
+    <h1 class="text-4xl font-bold text-white mb-6">
+      AI UI/UX IMPROVER
+    </h1>
+
+    <p class="text-green-400 text-xl">
+      {{ apiMessage() }}
+    </p>
+
+    <p class="text-slate-400 mt-3">
+      Database: {{ databaseStatus() }}
+    </p>
+
+  </div>
 </div>
